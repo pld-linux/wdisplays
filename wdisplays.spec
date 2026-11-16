@@ -1,11 +1,11 @@
 Summary:	Application for configuring displays in Wayland compositors
 Name:		wdisplays
-Version:	1.1.3
+Version:	1.3.0
 Release:	1
 License:	GPL v3+
 Group:		Applications
 Source0:	https://github.com/artizirk/wdisplays/archive/%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	9af57fce841d02bc69f6912e046704cf
+# Source0-md5:	14e12f802d910fd4ffc776195fc53964
 URL:		https://github.com/artizirk/wdisplays/
 BuildRequires:	gtk+3-devel >= 3.24
 BuildRequires:	libepoxy-devel
@@ -57,4 +57,5 @@ rm -rf $RPM_BUILD_ROOT
 %doc CHANGELOG.md README.md
 %attr(755,root,root) %{_bindir}/wdisplays
 %{_desktopdir}/network.cycles.wdisplays.desktop
+%{_datadir}/glib-2.0/schemas/network.cycles.wdisplays.gschema.xml
 %{_iconsdir}/hicolor/scalable/apps/network.cycles.wdisplays.svg
